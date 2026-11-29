@@ -1,20 +1,20 @@
-### Building blogs
+# Building blogs
 
-##### But, Why?
+## But, Why?
 
 I always wanted a place where I could write down my thoughts, experiments, works and share my knowledge with the world. There are actually several platforms that allow you to do so, but since I built [frames](https://pr4j3sh.github.io/frames/), I was destined to create an ecosystem that uses [ui](https://pr4j3sh.github.io/ui/).
 
 So, here we are. Introducing **blogs** - a place for me to share my work.
 
-##### Early Encounters
+## Early Encounters
 
 I've been in the world of software development since 2017 (it's a long story, will tell you some other day) and I have used several platforms for blogging. Started off with [Medium](https://medium.com/), it caters to a wide range of audiences, I wanted something specific for developers. Well, [dev.to](https://dev.to/) was a great choice, wrote loads of articles there, got recognition on [X](https://x.com/pr4j3sh) (formerly Twitter) and by that time I also discovered [Hashnode](https://hashnode.com/), but the idea of building a platform on my own was always at the back of my mind.
 
-##### Early Adventures
+## Early Adventures
 
 So, I decided to create one of my own platforms. First choice was [NextJs](https://nextjs.org/) + [Contentlayer](https://contentlayer.dev/). However, it didn't last long as the NextJs's upgrade wasn`t compatible with Contentlayer and the application broke. I even tried using [Docusaurus](https://docusaurus.io/), but their UI, yea I don't wanna talk about that. Then, came in [Astro](https://astro.build/), life saver, all-in-one for sharing my experiments, projects, even about me. But still I didn't build it, picked up a template from astro. I was highly inspired by astro though, and that somewhat helped in building **blogs**.
 
-##### blogs is Simple
+## blogs is Simple
 
 **blogs** is default [NextJs](https://nextjs.org/) + [ui](https://pr4j3sh.github.io/ui/) with [@next/mdx](https://www.npmjs.com/package/@next/mdx), [date-fns](https://date-fns.org/), and a [utility](https://github.com/pr4j3sh/temp-blog/blob/master/src/lib/utils.js) function. Yup, that's it.
 

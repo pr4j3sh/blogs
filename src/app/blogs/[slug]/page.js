@@ -7,17 +7,38 @@ export default async function Page({ params }) {
   const { default: Blog } = await import(`@/blogs/${slug}.md`);
 
   return (
-    <section>
-      <Link href="/" className="btns">
-        <button className="icon">
-          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24">
-            <path fill="currentColor" d="m9 18l-6-6l6-6l1.4 1.4L6.8 11H21v2H6.8l3.6 3.6z" />
-          </svg>
-        </button>
-        <span>Back</span>
-      </Link>
-      <Blog />
-    </section>
+    <main className="flex-1 pb-8">
+      {/* Previous pr4j3sh/ui classes: btns, icon */}
+      <div className="py-6 sm:py-8">
+        <Link
+          href="/"
+          className="group inline-flex items-center gap-3 text-sm tracking-[0.12em] text-muted-foreground uppercase transition-colors duration-200 hover:text-foreground"
+        >
+          <span
+            className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-border/70 transition-all duration-200 group-hover:border-accent/40 group-hover:bg-surface"
+            aria-hidden="true"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              className="transition-transform duration-200 group-hover:-translate-x-0.5"
+            >
+              <path
+                fill="currentColor"
+                d="m9 18l-6-6l6-6l1.4 1.4L6.8 11H21v2H6.8l3.6 3.6z"
+              />
+            </svg>
+          </span>
+          <span>Back to writing</span>
+        </Link>
+      </div>
+
+      <article className="prose prose-base md:prose-lg prose-editorial dark:prose-invert max-w-none prose-headings:scroll-mt-24">
+        <Blog />
+      </article>
+    </main>
   );
 }
 

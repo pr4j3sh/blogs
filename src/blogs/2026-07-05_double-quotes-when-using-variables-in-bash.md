@@ -1,4 +1,6 @@
-### Use Double Quotes When Using Variables in Bash
+# Use Double Quotes When Using Variables in Bash
+
+## But Why?
 
 Earlier I was experimenting with bash scripting, revising it again from [w3schools](https://www.w3schools.com/bash/bash_syntax.php) as you'll be able to find on [here](https://github.com/pr4j3sh/lang/tree/master/src/bash).
 
@@ -78,6 +80,8 @@ variable
 Why are all the files/directories being listed right after the `arithmetic_operators`? Weird, right?
 
 > Can you spot the bug?
+
+## The Fix
 
 Well, the problem was I did not use double quotes around the variable names in the for loop, [these](https://github.com/pr4j3sh/lang/blob/48517f47545cc07241ab64e115bddd830ffe041c/src/bash/operators/main.sh#L38-L39) lines and hence globbing occured with path expansion.
 
